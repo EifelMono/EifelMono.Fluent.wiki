@@ -8,10 +8,10 @@
       <_Parameter1>$([System.DateTime]::UtcNow.ToString("yyyyMMddHHmmss"))</_Parameter1>
     </AssemblyAttribute>
   </ItemGroup>
-```xml
+```
 
 ## Request the BuildTimeStampUTC from your Assembly
 
 ```csharp
   YourAssembly?.GetCustomAttribute<BuildTimeStampUtcAttribute>()?.DateTime?? DateTime.MinValue
-```xml
+```
