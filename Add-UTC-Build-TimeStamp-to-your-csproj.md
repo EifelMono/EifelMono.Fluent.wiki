@@ -10,7 +10,7 @@
   </ItemGroup>
 ```
 
-* Request the BuildTimeStampUTC from your Assembly
+* Request the BuildTimeStampUTC DateTime from your assembly
 
 ```csharp
   YourAssembly?.GetCustomAttribute<BuildTimeStampUtcAttribute>()?.DateTime?? DateTime.MinValue
