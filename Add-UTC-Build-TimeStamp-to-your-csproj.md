@@ -1,6 +1,6 @@
-## Add nutget EifelMono.Fluent to your project
+### Add nutget EifelMono.Fluent to your project
 
-## Add the following snippet to the csproj
+### Add the following snippet to the csproj
 
 ```xml
   <ItemGroup>
@@ -10,7 +10,7 @@
   </ItemGroup>
 ```
 
-## Request the BuildTimeStampUTC from your Assembly
+### Request the BuildTimeStampUTC from your Assembly
 
 ```csharp
   YourAssembly?.GetCustomAttribute<BuildTimeStampUtcAttribute>()?.DateTime?? DateTime.MinValue
