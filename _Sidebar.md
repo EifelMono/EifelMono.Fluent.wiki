@@ -1,0 +1,5 @@
+* [Home](https://github.com/EifelMono/EifelMono.Fluent/wiki)
+* [FilePath](https://github.com/EifelMono/EifelMono.Fluent/wiki/FilePath)
+* [DirectoryPath](https://github.com/EifelMono/EifelMono.Fluent/wiki/DirectoryPath)
+* [fluent](https://github.com/EifelMono/EifelMono.Fluent/wiki/fluent)
+* [Extensions](https://github.com/EifelMono/EifelMono.Fluent/wiki/Extensions)
