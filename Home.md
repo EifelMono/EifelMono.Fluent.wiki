@@ -8,7 +8,7 @@ src.WriteLine("Hello World");
 ```
 
 ```csharp
-foreach(var file in src.Directory().GetAllFiles(@"**\*.cs"))
+foreach(var file in src.Directory().GetAllFiles(@"**\*.cs,*.txt"))
 {
 }
 ```
