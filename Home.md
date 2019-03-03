@@ -15,6 +15,6 @@ foreach(var file in src.Directory().GetAllFiles(@"**\*.cs,*.txt"))
 
 * Create a new directory below the src "src/Hello/World"
 ```csharp
-var newDir= src.Clone("Hello", "World").EnsureDirectoryExist();
+var newDir= src.Directory().Clone("Hello", "World").EnsureDirectoryExist();
 
 ```
