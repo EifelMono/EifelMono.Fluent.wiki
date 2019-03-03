@@ -1,3 +1,9 @@
+# How to add a new Attribute to your project, assembly
+
+##Add UTC Build TimeStamp to your csproj
+
+**BuildTimeStampUtcAttribute**
+
 * Add nutget EifelMono.Fluent to your project
 
 * Add the following snippet to the csproj
