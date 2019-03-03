@@ -19,3 +19,9 @@
 ```csharp
   YourAssembly?.GetCustomAttribute<BuildTimeStampUtcAttribute>()?.DateTime?? DateTime.MinValue
 ```
+
+* Involved code files in EifelMono.Fluent
+  * BuildTimeStampUtcAttribute.cs
+  * EifelMono.csproj
+
+
