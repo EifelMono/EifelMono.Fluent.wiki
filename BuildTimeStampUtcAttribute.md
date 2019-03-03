@@ -1,6 +1,6 @@
 # How to add a new Attribute to your project, assembly
 
-##Add UTC Build TimeStamp to your csproj
+## Add UTC Build TimeStamp to your csproj
 
 **BuildTimeStampUtcAttribute**
 
