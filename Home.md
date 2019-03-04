@@ -5,6 +5,7 @@ Write fluent code.
 See project sample EifelMono.Fluent.ConsoleTestApp
 
 ```csharp
+Console.WriteLine($"EifelMono.Fluent FilePath, DirectoryPath, ....");
 var testFile = new FilePath(@"C:\temp\src", "test.txt")
     .EnsureDirectoryExist()
     .DeleteIfExist(); // if file exist
@@ -13,15 +14,29 @@ testFile.WriteLine("Line 2");
 
 testFile.Copy("test.bak");
 
+Console.WriteLine(@"**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
     Console.WriteLine(file);
 
 var newDir = testFile.Directory.Clone("Hello", "World").EnsureExist();
-foreach (var directory in testFile.Directory.GetDirectories(@"**"))
+Console.WriteLine("**");
+foreach (var directory in testFile.Directory.GetDirectories("**"))
+    Console.WriteLine(directory);
+
+Console.WriteLine(@"**\Hello\**");
+foreach (var directory in testFile.Directory.GetDirectories(@"**\Hello\**"))
+    Console.WriteLine(directory);
+Console.WriteLine(@"**\Hello\*");
+foreach (var directory in testFile.Directory.GetDirectories(@"**\Hello\*"))
     Console.WriteLine(directory);
 
 testFile.Copy(newDir);
+Console.WriteLine(@"**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
+    Console.WriteLine(file);
+
+Console.WriteLine(@"**\Hello\**\*.txt,*.bak");
+foreach (var file in testFile.Directory.GetFiles(@"**\Hello\**\*.txt,*.bak"))
     Console.WriteLine(file);
 
 var jsonFile = new FilePath(testFile.Directory, "test.json")
@@ -33,13 +48,20 @@ var spezialFolders = fluent.Enum.Values<Environment.SpecialFolder>()
 jsonFile.WriteAllText(spezialFolders.ToJson());
 var spezialFoldersFromFile = jsonFile.ReadAllText().FromJson<List<FilePath>>();
 
-Console.WriteLine($"fluent.App");
-Console.WriteLine(fluent.App.AllInfos());
+Console.WriteLine("Waiting for key return");
+Console.ReadLine();
 
-Console.WriteLine($"fluent.FluentLib");
-Console.WriteLine(fluent.FluentLib.AllInfo());
+Console.WriteLine($"About App, Lib, OS");
 
-Console.WriteLine(fluent.FluentLib.Version);
+Console.WriteLine(fluent.OS.ToJson());
+Console.WriteLine(fluent.FluentLib.ToJson());
+Console.WriteLine(fluent.FluentLib.CustomAttributesAsJson());
 
-Console.WriteLine(fluent.FluentLib.AllInfos());
+Console.WriteLine($"fluent.App info about this app");
+Console.WriteLine(fluent.App.ToJson());
+Console.WriteLine(fluent.App.BuildTimeStampUtc.ToLocalTime());
+Console.WriteLine(fluent.App.BuildMachineName);
+
+Console.WriteLine("Waiting for key return");
+Console.ReadLine();
 ```
