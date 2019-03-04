@@ -16,7 +16,6 @@ testFile.Copy("test.bak");
 ```
 **DirectoryPath**
 ```csharp
-Console.WriteLine(@"**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
     Console.WriteLine(file);
 ```
