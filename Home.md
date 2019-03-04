@@ -23,21 +23,16 @@ foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
 
 ```csharp
 var newDir = testFile.Directory.Clone("Hello", "World").EnsureExist();
-Console.WriteLine("**");
 foreach (var directory in testFile.Directory.GetDirectories("**"))
     Console.WriteLine(directory);
-Console.WriteLine(@"**\Hello\**");
 foreach (var directory in testFile.Directory.GetDirectories(@"**\Hello\**"))
     Console.WriteLine(directory);
-Console.WriteLine(@"**\Hello\*");
 foreach (var directory in testFile.Directory.GetDirectories(@"**\Hello\*"))
     Console.WriteLine(directory);
 testFile.Copy(newDir);
-Console.WriteLine(@"**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
     Console.WriteLine(file);
 
-Console.WriteLine(@"**\Hello\**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\Hello\**\*.txt,*.bak"))
     Console.WriteLine(file);
 ```
@@ -65,5 +60,4 @@ Console.WriteLine($"fluent.App info about this app");
 Console.WriteLine(fluent.App.ToJson());
 Console.WriteLine(fluent.App.BuildTimeStampUtc.ToLocalTime());
 Console.WriteLine(fluent.App.BuildMachineName);
-
 ```
