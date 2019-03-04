@@ -2,7 +2,7 @@ Welcome to the EifelMono.Fluent wiki!
 
 Write fluent code.
 
-See project sample EifelMono.Fluent.ConsoleTestApp
+See project sample [EifelMono.Fluent.ConsoleTestApp](https://github.com/EifelMono/EifelMono.Fluent/tree/master/src/EifelMono.Fluent.ConsoleTestApp)
 
 **FilePath**
 ```csharp
