@@ -4,7 +4,7 @@ Write fluent code.
 
 See project sample EifelMono.Fluent.ConsoleTestApp
 
-EifelMono.Fluent FilePath, DirectoryPath, ....
+**FilePath**
 ```csharp
 // var testFile = new FilePath(@"C:\temp\src", "test.txt")
 var testFile = new FilePath(@"C:\temp\src\test.txt")
@@ -14,7 +14,7 @@ testFile.WriteLine("Line 1");
 testFile.WriteLine("Line 2");
 testFile.Copy("test.bak");
 ```
-
+**DirectoryPath**
 ```csharp
 Console.WriteLine(@"**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
