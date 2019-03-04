@@ -35,7 +35,7 @@ foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
 foreach (var file in testFile.Directory.GetFiles(@"**\Hello\**\*.txt,*.bak"))
     Console.WriteLine(file);
 ```
-*FilePath, JsonExtension ...
+**FilePath, JsonExtension, ...**
 ```csharp
 var jsonFile = new FilePath(testFile.Directory, "test.json")
     .DeleteIfExist();
@@ -45,7 +45,7 @@ jsonFile.WriteAllText(spezialFolders.ToJson());
 var spezialFoldersFromFile = jsonFile.ReadAllText().FromJson<List<FilePath>>();
 ```
 
-fluent App, Lib, OS, ...
+**fluent App, Lib, OS, ...**
 ```csharp
 Console.WriteLine(fluent.OS.ToJson());
 Console.WriteLine(fluent.FluentLib.ToJson());
