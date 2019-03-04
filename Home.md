@@ -20,7 +20,7 @@ Console.WriteLine(@"**\*.txt,*.bak");
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
     Console.WriteLine(file);
 ```
-
+**FilePath, DirectoryPath**
 ```csharp
 var newDir = testFile.Directory.Clone("Hello", "World").EnsureExist();
 foreach (var directory in testFile.Directory.GetDirectories("**"))
@@ -32,7 +32,6 @@ foreach (var directory in testFile.Directory.GetDirectories(@"**\Hello\*"))
 testFile.Copy(newDir);
 foreach (var file in testFile.Directory.GetFiles(@"**\*.txt,*.bak"))
     Console.WriteLine(file);
-
 foreach (var file in testFile.Directory.GetFiles(@"**\Hello\**\*.txt,*.bak"))
     Console.WriteLine(file);
 ```
