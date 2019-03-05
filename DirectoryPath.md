@@ -1,4 +1,4 @@
-DirectoryPath
+More doc later...
 
 ```csharp
 // var testFile = new FilePath(@"C:\temp\src", "test.txt")
