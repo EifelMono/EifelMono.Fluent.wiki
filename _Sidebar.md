@@ -3,3 +3,4 @@
 * [DirectoryPath](https://github.com/EifelMono/EifelMono.Fluent/wiki/DirectoryPath)
 * [fluent](https://github.com/EifelMono/EifelMono.Fluent/wiki/fluent)
 * [Extensions](https://github.com/EifelMono/EifelMono.Fluent/wiki/Extensions)
+* [WaitValue/WaitEnumValue](https://github.com/EifelMono/EifelMono.Fluent/wiki/WaitValue-WaitEnumValue)
