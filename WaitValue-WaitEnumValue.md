@@ -15,6 +15,8 @@ else
 ```
 
 ## WaitEnumValue
+
+```csharp
 var v = new WaitEnumValue<DayOfWeek>(DayOfWeek.Friday);
 _ = Task.Run(async () =>
 {
